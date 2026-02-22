@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  background: white;
+  color: black;
+}
+
+.container {
+  display: flex;
+  width: 300vw;
+  height: 100vh;
+  transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.panel {
+  width: 100vw;
+  height: 100vh;
+  padding: 4rem;
+}
+
+/* LANDING */
+.gallery {
+  display: flex;
+  gap: 2rem;
+  height: 100%;
+  align-items: center;
+}
+
+.gallery img {
+  height: 80%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.about h1 {
+  font-weight: 400;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* INDEX */
+.index {
+  overflow-y: auto;
+}
+
+.index-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.project {
+  font-size: 2rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.project:hover {
+  color: #999;
+}
